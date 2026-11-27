@@ -1,0 +1,113 @@
+/* =========================================================
+   СКЛЕЙКА — студия видеомонтажа. Общие стили всех страниц.
+   Палитра: графит #15141A, кремовый #EFEBE3, акцент #F24A2E, серый #8C8A92
+   Шрифты: Dela Gothic One (заголовки, как в 2HANDS), Manrope (текст)
+   ========================================================= */
+:root {
+  --ink: #15141a;
+  --cream: #efebe3;
+  --accent: #f24a2e;
+  --accent-dark: #c8361e;
+  --gray: #8c8a92;
+  --line: rgba(21, 20, 26, 0.12);
+  --radius: 14px;
+  --container: 1360px;          /* 12 колонок × 95 px + 11 промежутков × 20 px (сетка макета) */
+  --font-head: "Dela Gothic One", "Manrope", "Arial Black", sans-serif;
+  --font-body: "Manrope", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+}
+img, video { max-width: 100%; display: block; }
+h1, h2, h3 { font-family: var(--font-head); font-weight: 400; line-height: 1.12; margin: 0 0 0.5em; letter-spacing: 0; }
+h1 { font-size: clamp(36px, 5.2vw, 76px); }
+h2 { font-size: clamp(28px, 3.2vw, 46px); }
+h3 { font-size: 21px; font-weight: 600; }
+p { margin: 0 0 1em; }
+a { color: inherit; }
+
+.container { width: min(var(--container), 100% - 40px); margin-inline: auto; }
+.section { padding: 96px 0; }
+.section--dark { background: var(--ink); color: var(--cream); }
+.eyebrow { font-family: var(--font-head); font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+.lead { font-size: 20px; color: #47454f; max-width: 640px; }
+.section--dark .lead { color: #c9c5bd; }
+
+/* ---------- Кнопки: состояния hover / active / focus ---------- */
+.btn-main, .btn-ghost {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 15px 28px; border-radius: 999px;
+  font-family: var(--font-head); font-size: 15px; font-weight: 600; text-decoration: none;
+  border: 2px solid var(--accent); cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.12s, box-shadow 0.2s;
+}
+.btn-main { background: var(--accent); color: #fff; }
+.btn-main:hover { background: var(--accent-dark); border-color: var(--accent-dark); box-shadow: 0 8px 22px rgba(242, 74, 46, 0.35); }
+.btn-main:active { transform: scale(0.96); box-shadow: none; }
+.btn-ghost { background: transparent; color: inherit; border-color: currentColor; }
+.btn-ghost:hover { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+.section--dark .btn-ghost:hover { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+.btn-ghost:active { transform: scale(0.96); }
+.btn-main:focus-visible, .btn-ghost:focus-visible, .nav a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* ---------- Шапка ---------- */
+.header { position: sticky; top: 0; z-index: 50; background: rgba(239, 235, 227, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.header__inner { display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 24px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: var(--font-head); font-weight: 800; font-size: 22px; letter-spacing: 0.04em; }
+.logo svg { width: 34px; height: 34px; transition: transform 0.3s; }
+.logo:hover svg { transform: rotate(-12deg); }
+.nav { display: flex; gap: 30px; list-style: none; margin: 0; padding: 0; }
+.nav a { text-decoration: none; font-weight: 600; position: relative; padding: 6px 0; color: var(--ink); }
+.nav a::after { content: ""; position: absolute; left: 0; bottom: 0; width: 0; height: 2px; background: var(--accent); transition: width 0.25s; }
+.nav a:hover::after, .nav a[aria-current="page"]::after { width: 100%; }
+.nav a:active { color: var(--accent); }
+.menu-btn { display: none; background: none; border: 0; font-size: 28px; cursor: pointer; color: var(--ink); }
+
+/* ---------- Подвал ---------- */
+.footer { background: var(--ink); color: #c9c5bd; padding: 56px 0 32px; font-size: 15px; }
+.footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; }
+.footer .logo { color: var(--cream); }
+.footer a { color: var(--cream); text-decoration: none; }
+.footer a:hover { color: var(--accent); }
+.footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.footer__copy { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(239, 235, 227, 0.15); color: var(--gray); font-size: 13px; }
+
+/* ---------- Экран загрузки (дополнительная ценность) ---------- */
+.loader { position: fixed; inset: 0; z-index: 999; background: var(--ink); display: flex; align-items: center; justify-content: center; transition: opacity 0.5s, visibility 0.5s; }
+.loader.is-hidden { opacity: 0; visibility: hidden; }
+.loader__leader { position: relative; width: 190px; height: 190px; border-radius: 50%; border: 3px solid var(--cream); display: flex; align-items: center; justify-content: center; }
+.loader__leader::before, .loader__leader::after { content: ""; position: absolute; background: rgba(239, 235, 227, 0.35); }
+.loader__leader::before { width: 100%; height: 2px; }
+.loader__leader::after { width: 2px; height: 100%; }
+.loader__sweep { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(rgba(242, 74, 46, 0.6) 0 25%, transparent 25%); animation: spin 0.45s linear infinite; }
+.loader__num { position: relative; font-family: var(--font-head); font-size: 86px; font-weight: 800; color: var(--cream); }
+.loader__cap { position: absolute; bottom: 70px; font-family: var(--font-head); letter-spacing: 0.3em; color: var(--gray); font-size: 13px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---------- Появление при прокрутке ---------- */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.6s, transform 0.6s; }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 900px) {
+  .menu-btn { display: block; }
+  .nav { position: absolute; top: 78px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--cream); border-bottom: 1px solid var(--line); display: none; }
+  .nav.is-open { display: flex; }
+  .nav a { display: block; padding: 14px 20px; }
+  .header__cta { display: none; }
+  .section { padding: 64px 0; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* Dela Gothic One — одно начертание: запрещаем браузеру рисовать «ложный» жирный */
+html { font-synthesis: none; }
