@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Портфолио — СКЛЕЙКА, студия видеомонтажа</title>
+  <meta name="description" content="Промо-ролики для брендов, моушн-дизайн и анимация текста — примеры работ студии.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Dela+Gothic+One&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/grid-pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="СКЛЕЙКА — на главную">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="7" width="30" height="20" rx="4" fill="#15141a"/><rect x="5" y="10" width="3" height="3" fill="#efebe3"/><rect x="5" y="21" width="3" height="3" fill="#efebe3"/><rect x="26" y="10" width="3" height="3" fill="#efebe3"/><rect x="26" y="21" width="3" height="3" fill="#efebe3"/><path d="M14 4 L20 30" stroke="#f24a2e" stroke-width="3"/></svg>
+        СКЛЕЙКА
+      </a>
+      <button class="menu-btn" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav aria-label="Основное меню">
+        <ul class="nav">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="portfolio.html" aria-current="page">Портфолио</a></li>
+          <li><a href="#">Тарифы</a></li>
+        </ul>
+      </nav>
+      <a class="btn-main header__cta" href="#">Заказать монтаж</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Портфолио</p>
+        <h1>Наши работы</h1>
+        <p class="lead">Нажмите на карточку, чтобы посмотреть фрагмент ролика.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Фильтр работ">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter" type="button" data-filter="promo" aria-pressed="false">Промо брендов</button>
+          <button class="filter" type="button" data-filter="motion" aria-pressed="false">Моушн-дизайн</button>
+        </div>
+
+        <div class="gallery">
+          <button class="work work--tall" type="button" data-cat="promo" data-video="video/premka-street.mp4" data-title="PREMKA — «Городской образ»" data-text="Промо streetwear-бренда: вертикальный ролик для Reels, крупные жёлтые титры, монтаж в ритм трека.">
+            <img src="img/work/premka-street.jpg" alt="Кадр промо PREMKA «Городской образ»" loading="lazy"><span class="work__cap"><b>PREMKA</b><span>Промо · Reels</span></span>
+          </button>
+          <button class="work work--wide" type="button" data-cat="motion" data-video="video/reel-60fps.mp4" data-title="Моушн-шоурил «60 FPS»" data-text="Шоурил моушн-студии: кинетическая типографика, анимированная инфографика, плавные пружинные анимации.">
+            <img src="img/work/reel-60fps.jpg" alt="Кадр моушн-шоурила «60 FPS»" loading="lazy"><span class="work__cap"><b>60 FPS</b><span>Моушн-дизайн · шоурил</span></span>
+          </button>
+          <button class="work work--tall" type="button" data-cat="promo" data-video="video/premka-olymp.mp4" data-title="PREMKA — «Олимпийка»" data-text="Серия роликов о вещах из коллекции: плашки с названием товара, крупные планы, быстрые склейки.">
+            <img src="img/work/premka-olymp.jpg" alt="Кадр промо PREMKA «Олимпийка»" loading="lazy"><span class="work__cap"><b>Олимпийка</b><span>Промо · Reels</span></span>
+          </button>
+          <button class="work" type="button" data-cat="motion" data-video="video/reel-click.mp4" data-title="Моушн-шоурил «CLICK.»" data-text="Анимация интерфейса: курсор, кнопка и микроанимации — ролик собран полностью из кода.">
+            <img src="img/work/reel-click.jpg" alt="Кадр моушн-шоурила «CLICK.»" loading="lazy"><span class="work__cap"><b>CLICK.</b><span>Моушн · UI-анимация</span></span>
+          </button>
+          <button class="work" type="button" data-cat="motion" data-video="video/motion-text.mp4" data-title="Аниматоры текста" data-text="Побуквенная анимация: появление, хаотичное движение с затуханием и 3D-пролёт камеры. After Effects.">
+            <img src="img/work/motion-text.jpg" alt="Кадр анимации текста «ХАОС»" loading="lazy"><span class="work__cap"><b>Аниматоры текста</b><span>Моушн · After Effects</span></span>
+          </button>
+          <button class="work work--tall" type="button" data-cat="promo" data-video="video/premka-classic.mp4" data-title="PREMKA — «Классика»" data-text="Ролик о товаре: фирменные фиолетовые плашки, графичные переходы-полосы, чёрно-белый эффект и призыв перейти в Telegram в конце.">
+            <img src="img/work/premka-classic.jpg" alt="Кадр промо PREMKA «Классика»: олимпийка adidas и плашка «Классика»" loading="lazy"><span class="work__cap"><b>Классика</b><span>Промо · товар</span></span>
+          </button>
+          <button class="work work--wide" type="button" data-cat="motion" data-video="video/motion-fire.mp4" data-title="Анимация огня" data-text="Огонь из частиц CC Particle World, Colorama и Turbulent Displace, вписанный в фотографию костра.">
+            <img src="img/work/motion-fire.jpg" alt="Кадр анимации огня на фото костра" loading="lazy"><span class="work__cap"><b>Огонь на фото</b><span>Моушн · VFX</span></span>
+          </button>
+          <button class="work work--tall" type="button" data-cat="promo" data-video="video/premka-style.mp4" data-title="PREMKA — «Свой стиль»" data-text="Финальный ролик серии: собранный образ, призыв к покупке, логотип бренда в конце.">
+            <img src="img/work/premka-style.jpg" alt="Кадр промо PREMKA «Свой стиль»" loading="lazy"><span class="work__cap"><b>Свой стиль</b><span>Промо · Reels</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <button class="lightbox__close" type="button" aria-label="Закрыть">✕</button>
+    <div class="lightbox__box">
+      <video controls autoplay muted loop playsinline></video>
+      <div>
+        <p class="eyebrow">Фрагмент работы</p>
+        <h2 id="lb-title">Название</h2>
+        <p class="lightbox__text">Описание</p>
+        <div class="lightbox__nav">
+          <button class="btn-ghost lightbox__prev" type="button">← Назад</button>
+          <button class="btn-ghost lightbox__next" type="button">Далее →</button>
+        </div>
+        <p style="margin-top:24px"><a class="btn-main" href="#">Хочу такой ролик</a></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a class="logo" href="index.html">СКЛЕЙКА</a>
+        <ul><li><a href="services.html">Услуги</a></li><li><a href="portfolio.html">Портфолио</a></li><li><a href="#">Тарифы</a></li><li><a href="#">Заказать</a></li></ul>
+        <ul><li>Санкт-Петербург, онлайн по всей России</li><li><a href="mailto:hello@skleyka.studio">hello@skleyka.studio</a></li><li>Telegram: @skleyka_studio</li></ul>
+      </div>
+      <p class="footer__copy">© 2026 СКЛЕЙКА — учебный проект, Золкин Т. М., гр. 3-МЗ-4</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
