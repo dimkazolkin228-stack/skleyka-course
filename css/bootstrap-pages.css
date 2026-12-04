@@ -1,0 +1,51 @@
+/* Страницы на Bootstrap 5 («Тарифы», «Заказ», «Подтверждение»): фирменные цвета поверх Bootstrap */
+body { background: var(--cream); color: var(--ink); font-family: var(--font-body); }
+.container { max-width: none; }   /* ширину задаёт общий .container из style.css — как на остальных страницах */
+.header a, .footer a { text-decoration: none; }
+.page-head { padding: 72px 0 32px; }
+.page-head h1 { font-size: clamp(34px, 4.4vw, 64px); }
+
+.plan { border: 1px solid var(--line); border-radius: var(--radius); background: #fff; transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s; }
+.plan:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(21, 20, 26, 0.12); border-color: var(--accent); }
+.plan--best { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+.plan__price { font-family: var(--font-head); font-size: 40px; font-weight: 800; }
+.plan__price small { font-size: 15px; font-weight: 400; font-family: var(--font-body); color: var(--gray); }
+.plan ul { padding-left: 18px; }
+.plan .badge { background: var(--accent); font-family: var(--font-head); font-weight: 600; }
+
+.calc { background: #fff; border-radius: 20px; border: 1px solid var(--line); }
+.calc__total { background: var(--ink); color: var(--cream); border-radius: 16px; }
+.calc__sum { font-family: var(--font-head); font-size: 48px; font-weight: 800; color: var(--accent); line-height: 1.1; transition: transform 0.2s; }
+.calc__sum.bump { transform: scale(1.08); }
+
+.form-control, .form-select { border-radius: 10px; padding: 12px 14px; border-color: #cfcac0; }
+.form-control:focus, .form-select:focus, .form-check-input:focus { border-color: var(--accent); box-shadow: 0 0 0 0.2rem rgba(242, 74, 46, 0.2); }
+.form-check-input:checked { background-color: var(--accent); border-color: var(--accent); }
+.form-range::-webkit-slider-thumb { background: var(--accent); }
+.form-range::-moz-range-thumb { background: var(--accent); }
+.form-label { font-weight: 600; }
+
+.accordion-button:not(.collapsed) { background: rgba(242, 74, 46, 0.08); color: var(--ink); }
+.accordion-button:focus { box-shadow: 0 0 0 0.2rem rgba(242, 74, 46, 0.2); }
+
+.order-card { background: #fff; border-radius: 20px; border: 1px solid var(--line); }
+.order-side { background: var(--ink); color: var(--cream); border-radius: 20px; }
+.order-side li { margin-bottom: 10px; }
+
+.success { min-height: calc(100vh - 78px); display: flex; align-items: center; }
+.success__icon { width: 110px; height: 110px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 52px; animation: pop 0.6s cubic-bezier(0.22, 1.4, 0.36, 1) both; }
+.success__num { font-family: var(--font-head); font-size: 28px; color: var(--accent); }
+@keyframes pop { from { transform: scale(0); } to { transform: scale(1); } }
+
+/* Мобильные: цена и итог не переносятся */
+.plan__price, .calc__sum { white-space: nowrap; }
+@media (max-width: 575px) {
+  .plan__price { font-size: 30px; }
+  .plan__price small { display: block; margin-top: 4px; }
+  .calc__sum { font-size: 36px; }
+}
+
+/* Цена тарифа: подпись всегда под суммой, размер плавает — ничего не вылезает из карточки */
+.plan__price { font-size: clamp(28px, 2.7vw, 40px); }
+.plan__price small { display: block; margin-top: 6px; }
+.calc__sum { font-size: clamp(34px, 3.4vw, 48px); }
