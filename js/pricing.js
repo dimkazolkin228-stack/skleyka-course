@@ -23,7 +23,7 @@
     sum.classList.add("bump");
     setTimeout(function () { sum.classList.remove("bump"); }, 180);
     desc.textContent = n + " × " + sec + " с" + (picked.length ? " · " + picked.join(", ") : "") + (express.checked ? " · срочно" : "");
-    link.href = "#";   // форма заказа появится в следующей версии
+    link.href = "order.html?service=" + service.value + "&count=" + n + "&total=" + total;
   }
   [service, count, length, express].forEach(function (el) { el.addEventListener("input", calc); });
   opts.forEach(function (o) { o.addEventListener("change", calc); });

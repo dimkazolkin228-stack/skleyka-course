@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оформление заказа — СКЛЕЙКА, студия видеомонтажа</title>
+  <meta name="description" content="Оформите заказ на монтаж ролика: услуга, контакты, ссылка на исходники и срок.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Dela+Gothic+One&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/bootstrap-pages.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="СКЛЕЙКА — на главную">
+        <svg viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="7" width="30" height="20" rx="4" fill="#15141a"/><rect x="5" y="10" width="3" height="3" fill="#efebe3"/><rect x="5" y="21" width="3" height="3" fill="#efebe3"/><rect x="26" y="10" width="3" height="3" fill="#efebe3"/><rect x="26" y="21" width="3" height="3" fill="#efebe3"/><path d="M14 4 L20 30" stroke="#f24a2e" stroke-width="3"/></svg>
+        СКЛЕЙКА
+      </a>
+      <button class="menu-btn" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav aria-label="Основное меню">
+        <ul class="nav">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="portfolio.html">Портфолио</a></li>
+          <li><a href="pricing.html">Тарифы</a></li>
+        </ul>
+      </nav>
+      <a class="btn-main header__cta" href="order.html" aria-current="page">Заказать монтаж</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Оформление заказа</p>
+        <h1>Расскажите о ролике</h1>
+        <p class="lead">Заполните форму — менеджер свяжется с вами в течение 2 часов, чтобы уточнить бриф.</p>
+      </div>
+    </section>
+
+    <section class="container pb-5">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <form class="order-card p-4 p-lg-5 needs-validation" id="order-form" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="f-name">Имя *</label>
+                <input class="form-control" id="f-name" name="name" required minlength="2" autocomplete="name" placeholder="Как к вам обращаться">
+                <div class="invalid-feedback">Введите имя (минимум 2 буквы).</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="f-contact">Телефон или Telegram *</label>
+                <input class="form-control" id="f-contact" name="contact" required pattern="(\+?[0-9\s\-\(\)]{10,18})|(@[A-Za-z0-9_]{4,32})" placeholder="+7 900 000-00-00 или @username">
+                <div class="invalid-feedback">Укажите телефон (10–11 цифр) или Telegram в формате @username.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="f-email">E-mail *</label>
+                <input class="form-control" id="f-email" name="email" type="email" required autocomplete="email" placeholder="name@example.ru">
+                <div class="invalid-feedback">Введите корректный e-mail.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="f-service">Услуга *</label>
+                <select class="form-select" id="f-service" name="service" required>
+                  <option value="">Выберите услугу</option>
+                  <option value="reels">Reels и Shorts</option>
+                  <option value="promo">Промо-ролик для бренда</option>
+                  <option value="motion">Моушн-дизайн</option>
+                  <option value="color">Цветокоррекция</option>
+                  <option value="subs">Субтитры и адаптация</option>
+                  <option value="clips">Нарезка стримов</option>
+                </select>
+                <div class="invalid-feedback">Выберите услугу.</div>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label" for="f-plan">Тариф</label>
+                <select class="form-select" id="f-plan" name="plan">
+                  <option value="custom">По калькулятору / свой</option>
+                  <option value="start">Старт — 2 500 ₽</option>
+                  <option value="brand">Бренд — 10 000 ₽</option>
+                  <option value="pro">Про — 18 000 ₽</option>
+                </select>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label" for="f-count">Количество роликов</label>
+                <input class="form-control" id="f-count" name="count" type="number" min="1" max="50" value="1">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label" for="f-deadline">Нужно к дате *</label>
+                <input class="form-control" id="f-deadline" name="deadline" type="date" required>
+                <div class="invalid-feedback">Выберите дату не раньше чем через 2 дня.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="f-link">Ссылка на исходники *</label>
+                <input class="form-control" id="f-link" name="link" type="url" required placeholder="https://disk.yandex.ru/...">
+                <div class="invalid-feedback">Вставьте ссылку на облачную папку (начинается с https://).</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="f-comment">Задача и пожелания</label>
+                <textarea class="form-control" id="f-comment" name="comment" rows="4" maxlength="1000" placeholder="Для чего ролик, референсы, музыка, что обязательно показать"></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="f-agree" required>
+                  <label class="form-check-label" for="f-agree">Согласен на обработку персональных данных *</label>
+                  <div class="invalid-feedback">Без согласия мы не сможем принять заказ.</div>
+                </div>
+              </div>
+              <div class="col-12 d-flex flex-wrap gap-3 align-items-center mt-2">
+                <button class="btn-main" type="submit">Отправить заказ</button>
+                <span class="text-secondary" id="f-total-note"></span>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-4">
+          <aside class="order-side p-4 h-100">
+            <p class="eyebrow">Что будет дальше</p>
+            <ol class="ps-3">
+              <li>Подтверждение заказа с номером — сразу после отправки.</li>
+              <li>Звонок или сообщение менеджера в течение 2 часов.</li>
+              <li>Первый вариант ролика — через 48 часов после брифа.</li>
+              <li>Правки и финальные файлы во всех форматах.</li>
+            </ol>
+            <p class="mt-4 mb-0" style="color:#c9c5bd">Вопросы? Пишите в Telegram @skleyka_studio</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a class="logo" href="index.html">СКЛЕЙКА</a>
+        <ul><li><a href="services.html">Услуги</a></li><li><a href="portfolio.html">Портфолио</a></li><li><a href="pricing.html">Тарифы</a></li><li><a href="order.html">Заказать</a></li></ul>
+        <ul><li>Санкт-Петербург, онлайн по всей России</li><li><a href="mailto:hello@skleyka.studio">hello@skleyka.studio</a></li><li>Telegram: @skleyka_studio</li></ul>
+      </div>
+      <p class="footer__copy">© 2026 СКЛЕЙКА — учебный проект, Золкин Т. М., гр. 3-МЗ-4</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>
