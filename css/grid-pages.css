@@ -41,7 +41,7 @@
 .work.is-hidden { display: none; }
 
 /* Всплывающее окно с роликом (pop-up) */
-.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(10, 9, 14, 0.9); display: grid; place-items: center; opacity: 0; visibility: hidden; transition: opacity 0.3s, visibility 0.3s; }
+.lightbox { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 100; background: rgba(10, 9, 14, 0.9); display: grid; place-items: center; opacity: 0; visibility: hidden; transition: opacity 0.3s, visibility 0.3s; }
 .lightbox.is-open { opacity: 1; visibility: visible; }
 .lightbox__box { display: grid; grid-template-columns: auto 320px; gap: 28px; align-items: center; max-width: 92vw; color: var(--cream); transform: scale(0.94); transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
 .lightbox.is-open .lightbox__box { transform: scale(1); }
